@@ -1,3 +1,3 @@
-# Onboarding Flow v1
+# Onboarding Flow v1.1
 
-![Onboarding wireflow](https://user-images.githubusercontent.com/46429375/195440530-7ba2e4f4-d953-449b-bea4-7a2a9826a655.png)
+![Onboarding wireflow v1.1](https://user-images.githubusercontent.com/46429375/195448433-0bb0974e-55ac-4542-936b-bfc89256491a.png)
