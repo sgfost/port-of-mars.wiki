@@ -1,3 +1,3 @@
-# Onboarding Flow v1.1
+# Onboarding Userflow v1.1
 
-![Onboarding wireflow v1.1](https://user-images.githubusercontent.com/46429375/195448433-0bb0974e-55ac-4542-936b-bfc89256491a.png)
+![PoM-openbeta-userflow](https://user-images.githubusercontent.com/46429375/195640163-2f4195c2-9956-4bcf-b11a-3cd0e2863c92.png)
