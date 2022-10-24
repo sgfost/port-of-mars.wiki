@@ -29,4 +29,4 @@
 
 `doc exec server yarn cli schedule create --date "2022-10-25T[TIME]-07:00" --before 60 --after 60`
 
-Will schedule a game so that the lobby is open 1 hour before and after [TIME] MST
+Will schedule a game so that the lobby is open 1 hour before and after [TIME] Arizona time
